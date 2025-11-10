@@ -1,0 +1,2 @@
+# Real-Time-IoT-Framework-for-Environmental-Monitoring-in-Egg-Incubation-Using-MQTT-and-Node-RED
+An IoT-based temperature and humidity monitoring system for egg incubation using ESP32-C3 and DHT11. Data is sent via MQTT to a Mosquitto broker and displayed on a Node-RED dashboard with gauges, charts, and LED indicators. It ensures optimal incubation conditions with real-time monitoring and color-based status alerts.
